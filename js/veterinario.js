@@ -601,7 +601,8 @@ function carregarProntuarioPaciente(tagCode) {
         if (pNome) pNome.textContent = pet.nome;
         if (pRaca) pRaca.textContent = pet.raca || 'SRD';
         if (pSexo) pSexo.innerHTML = `${pet.sexo || 'Macho'} • <strong>${pet.castrado !== false ? 'Castrado' : 'Não Castrado'}</strong>`;
-        if (pIdade) pIdade.innerHTML = `Idade: <strong>Aprox. 2 anos</strong>`;
+        if (pIdade) pIdade.innerHTML = `Idade: <strong>` pet.idade `<strong>`;
+//        if (pIdade) pIdade.innerHTML = `Idade: <strong>´Aprox. 2 anos´</strong>`;
         if (pPeso) pPeso.textContent = `${pet.peso ? parseFloat(pet.peso).toFixed(1) : '12.5'} kg`;
         if (pTag) pTag.textContent = pet.tag || codigoAlvo;
         if (pMicrochip) pMicrochip.textContent = pet.microchip || 'Pendente de Implante';
@@ -669,7 +670,8 @@ function carregarProntuarioPaciente(tagCode) {
       if (pNome) pNome.textContent = pet.nome;
       if (pRaca) pRaca.textContent = pet.raca || 'SRD';
       if (pSexo) pSexo.innerHTML = `${pet.sexo || 'Macho'} • <strong>${pet.castrado !== false ? 'Castrado' : 'Não Castrado'}</strong>`;
-      if (pIdade) pIdade.innerHTML = `Idade: <strong>Aprox. 2 anos</strong>`;
+      if (pIdade) pIdade.innerHTML = `Idade: <strong>` pet.idade `<Strong>`;
+//        if (pIdade) pIdade.innerHTML = `Idade: <strong>´Aprox. 2 anos´</strong>`;
       if (pPeso) pPeso.textContent = `${pet.peso ? parseFloat(pet.peso).toFixed(1) : '12.5'} kg`;
       if (pTag) pTag.textContent = pet.tag || codigoAlvo;
       if (pMicrochip) pMicrochip.textContent = pet.microchip || 'Pendente de Implante';
